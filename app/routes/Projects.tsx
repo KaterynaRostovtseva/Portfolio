@@ -5,39 +5,30 @@ import { useTranslations } from "../hooks/useTranslations";
 
 const projects = [
   {
-    title: { ua: "Great Shop", en: "Great Shop" },
-    description: {
-      ua: "Оплачений клієнтський магазин одягу, лютий 2026 – вересень 2026. Каталог, особистий кабінет, знижки, промокоди й адмінка. Репозиторій закритий.",
-      en: "Paid client clothing store, Feb 2026 – Sep 2026. Catalog, personal account, discounts, promo codes, and an admin panel. The repository is private.",
-    },
-    tech: ["Next.js", "React", "TypeScript", "Redux Toolkit", "RTK Query", "Tailwind CSS"],
-    links: [],
-  },
-  {
     title: { ua: "Лендинг на Contentful", en: "Contentful landing" },
     description: {
-      ua: "Оплачений клієнтський лендинг, жовтень 2025. Контент публікується в Contentful і виводиться в React. Репозиторій закритий.",
-      en: "Paid client landing page, Oct 2025. Content is published in Contentful and rendered in React. The repository is private.",
+      ua: "Оплачений клієнтський лендинг, жовтень 2025 – лютий 2026. Контент публікується в Contentful і виводиться в React. Репозиторій закритий.",
+      en: "Paid client landing page, Oct 2025 – Feb 2026. Content is published in Contentful and rendered in React. The repository is private.",
     },
-    tech: ["React", "Contentful"],
+    tech: ["React", "React Router", "Remix", "Contentful"],
     links: [],
   },
   {
     title: { ua: "CRM автошколи", en: "Driving School CRM" },
     description: {
-      ua: "Командний pet-проєкт Team Challenge, серпень 2026 – зараз. Екрани для учнів, адміністраторів, викладачів теорії та інструкторів. Розклад, запис на практику, теорія онлайн і тести.",
-      en: "Team pet project for Team Challenge, Aug 2026 – present. Screens for students, administrators, theory teachers, and instructors. Schedules, practical-lesson booking, online theory, and tests.",
+      ua: "Командний pet-проєкт Team Challenge, серпень 2026 – грудень 2026. Екрани для учнів, адміністраторів, викладачів теорії та інструкторів. Розклад, запис на практику, теорія онлайн і тести.",
+      en: "Team pet project for Team Challenge, Aug 2026 – Dec 2026. Screens for students, administrators, theory teachers, and instructors. Schedules, practical-lesson booking, online theory, and tests.",
     },
-    tech: ["React", "TypeScript", "Redux Toolkit", "RTK Query", "Ant Design"],
-    links: [],
+    tech: ["React", "TypeScript", "Redux Toolkit", "RTK Query", "Ant Design", "Vitest"],
+    links: [{ href: "https://github.com/stage-drive/stage-drive-frontend", label: { ua: "Код на GitHub", en: "GitHub code" } }],
   },
   {
     title: { ua: "Wearly Shop", en: "Wearly Shop" },
     description: {
-      ua: "Командний pet-проєкт Team Challenge, окремий від Great Shop. Магазин одягу: каталог, кабінет, промокоди й адмінка.",
-      en: "Team pet project for Team Challenge, separate from Great Shop. Clothing store with a catalog, account, promo codes, and an admin panel.",
+      ua: "Командний pet-проєкт Team Challenge, березень 2026 – листопад 2026. Магазин одягу: каталог, кабінет, промокоди й адмінка. Архітектура Feature-Sliced Design.",
+      en: "Team pet project for Team Challenge, Mar 2026 – Nov 2026. Clothing store with a catalog, account, promo codes, and an admin panel. Feature-Sliced Design.",
     },
-    tech: ["Next.js", "React", "TypeScript", "Redux Toolkit Query", "REST API"],
+    tech: ["Next.js", "React", "TypeScript", "Redux Toolkit", "RTK Query", "REST API", "Feature-Sliced Design"],
     image: "/images/wearly-shop-store.png",
     imagePosition: "top" as const,
     links: [{ href: "https://onwearly.pp.ua/", label: { ua: "Відкрити сайт", en: "Open site" } }],
@@ -45,37 +36,14 @@ const projects = [
   {
     title: { ua: "Coffeelane", en: "Coffeelane" },
     description: {
-      ua: "Магазин кави, травень 2025 – лютий 2026. Каталог, кошик, оформлення замовлення, авторизація й адмінка.",
-      en: "Coffee store, May 2025 – Feb 2026. Catalog, cart, checkout, authentication, and an admin area.",
+      ua: "Командний pet-проєкт, травень 2025 – лютий 2026. Магазин кави: каталог, кошик, оформлення замовлення, авторизація й адмінка.",
+      en: "Team pet project, May 2025 – Feb 2026. Coffee store with a catalog, cart, checkout, authentication, and an admin area.",
     },
     tech: ["React", "Redux Toolkit", "Material UI", "REST API", "Axios", "Vite"],
     image: "/images/Coffee page.png",
     links: [
       { href: "https://coffelane.vercel.app/", label: { ua: "Відкрити сайт", en: "Open site" } },
       { href: "https://github.com/KaterynaRostovtseva/Coffelane-e-commerce", label: { ua: "Код на GitHub", en: "GitHub code" } },
-    ],
-  },
-  {
-    title: { ua: "Multiwork", en: "Multiwork" },
-    description: {
-      ua: "Платформа для збору команди, липень 2024 – травень 2025. Проєкти, пошук за навичками, авторизація, закриті маршрути. Контент зі Strapi.",
-      en: "Team platform, Jul 2024 – May 2025. Projects, search by skills, authentication, and protected routes. Content comes from Strapi.",
-    },
-    tech: ["React", "Redux Toolkit", "Strapi", "Material UI", "React Router", "Axios"],
-    image: "/images/Registered.png",
-    links: [{ href: "https://github.com/KaterynaRostovtseva/Multiwork", label: { ua: "Код на GitHub", en: "GitHub code" } }],
-  },
-  {
-    title: { ua: "Аудіоплеєр", en: "Audio player" },
-    description: {
-      ua: "Плеєр, лютий 2024 – березень 2024. Відтворення, пошук, плейлисти, перетягування треків і візуалізатор через Web Audio API.",
-      en: "Player, Feb 2024 – Mar 2024. Playback, search, playlists, drag-and-drop, and a visualizer through the Web Audio API.",
-    },
-    tech: ["React", "Redux Toolkit", "Material UI", "Web Audio API"],
-    image: "/images/music-player.png",
-    links: [
-      { href: "https://music-player-reac.vercel.app/", label: { ua: "Відкрити сайт", en: "Open site" } },
-      { href: "https://github.com/KaterynaRostovtseva/music-player-react", label: { ua: "Код на GitHub", en: "GitHub code" } },
     ],
   },
 ];

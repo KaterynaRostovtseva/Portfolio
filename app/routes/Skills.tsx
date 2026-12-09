@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Layers, MousePointer2, TestTube } from "lucide-react";
 import { FaReact, FaHtml5, FaCss3Alt } from "react-icons/fa";
 import {
   SiTypescript,
@@ -29,6 +30,9 @@ const skills = [
   { name: "Strapi", icon: <SiStrapi className="text-indigo-600" /> },
   { name: "Contentful", icon: <SiContentful className="text-sky-600" /> },
   { name: "Vite", icon: <SiVite className="text-purple-600" /> },
+  { name: "Feature-Sliced Design", icon: <Layers className="text-blue-600" /> },
+  { name: "Vitest", icon: <TestTube className="text-green-600" /> },
+  { name: "Cursor", icon: <MousePointer2 className="text-gray-800 dark:text-gray-100" /> },
 ];
 
 export default function Skills() {
