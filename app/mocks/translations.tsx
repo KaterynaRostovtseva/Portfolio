@@ -32,7 +32,7 @@ export const translations = {
 
         // Projects
         projects_title: "Мої Проєкти",
-        projects_subtitle: "Репозиторій оплаченого лендинга закритий. Командні проєкти відкриваються на GitHub або на живому сайті.",
+        projects_subtitle: "Репозиторій оплаченого лендинга закритий. Командні проєкти і правила для Cursor відкриваються на GitHub або на живому сайті.",
         projects_github: "Код на GitHub",
 
         // Contacts
@@ -76,7 +76,7 @@ export const translations = {
 
         // Projects
         projects_title: "My Projects",
-        projects_subtitle: "The paid landing repository is private. Team projects open on GitHub or on a live site.",
+        projects_subtitle: "The paid landing repository is private. Team projects and the Cursor rules open on GitHub or on a live site.",
         projects_github: "GitHub code",
 
         // Contacts

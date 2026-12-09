@@ -46,6 +46,15 @@ const projects = [
       { href: "https://github.com/KaterynaRostovtseva/Coffelane-e-commerce", label: { ua: "Код на GitHub", en: "GitHub code" } },
     ],
   },
+  {
+    title: { ua: "Cursor workflow", en: "Cursor workflow" },
+    description: {
+      ua: "Публічні правила для Cursor, грудень 2026. Перевірка змін винесена в окрему функцію і закрита тестом на Vitest.",
+      en: "Public Cursor rules, December 2026. The review check is a plain function, covered by Vitest.",
+    },
+    tech: ["React", "TypeScript", "Vite", "Vitest"],
+    links: [{ href: "https://github.com/KaterynaRostovtseva/cursor-workflow", label: { ua: "Код на GitHub", en: "GitHub code" } }],
+  },
 ];
 
 const sectionVariants = {
