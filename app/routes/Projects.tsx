@@ -5,12 +5,12 @@ import { useTranslations } from "../hooks/useTranslations";
 
 const projects = [
   {
-    title: { ua: "Лендинг на Contentful", en: "Contentful landing" },
+    title: { ua: "Комерційні клієнтські проєкти (CMS і вебзастосунки)", en: "Commercial Client Projects (CMS & Web Apps)" },
     description: {
-      ua: "Фриланс / оплачений клієнтський проєкт, Web studio A. Boyko, жовтень 2025 – лютий 2026. Контент публікується в Contentful і виводиться в React. Репозиторій закритий.",
-      en: "Freelance / paid client project, Web studio A. Boyko, Oct 2025 – Feb 2026. Content is published in Contentful and rendered in React. The repository is private.",
+      ua: "Фриланс / оплачені клієнтські проєкти, Web studio A. Boyko, жовтень 2025 – лютий 2026. Кілька оплачених вебзастосунків і маркетингових сайтів. React, TypeScript, React Router v7 (Remix), Contentful. Репозиторії закриті під NDA.",
+      en: "Freelance / paid client projects, Web studio A. Boyko, Oct 2025 – Feb 2026. Multiple paid web applications and marketing websites. React, TypeScript, React Router v7 (Remix), Contentful. Repositories are private under NDA.",
     },
-    tech: ["React", "React Router", "Remix", "Contentful"],
+    tech: ["React", "TypeScript", "React Router", "Remix", "Contentful", "REST API"],
     links: [],
   },
   {

@@ -1,9 +1,12 @@
 import { motion } from "framer-motion";
-import { Layers, MousePointer2, TestTube } from "lucide-react";
+import { Globe, Layers, MousePointer2, TestTube } from "lucide-react";
 import { FaReact, FaHtml5, FaCss3Alt } from "react-icons/fa";
 import {
   SiTypescript,
   SiRedux,
+  SiReactquery,
+  SiAxios,
+  SiTestinglibrary,
   SiTailwindcss,
   SiMaterialdesign,
   SiNextdotjs,
@@ -22,6 +25,9 @@ const skills = [
   { name: "React Router", icon: <SiReactrouter className="text-red-500" /> },
   { name: "TypeScript", icon: <SiTypescript className="text-blue-600" /> },
   { name: "Redux Toolkit", icon: <SiRedux className="text-purple-500" /> },
+  { name: "RTK Query", icon: <SiReactquery className="text-red-500" /> },
+  { name: "Axios", icon: <SiAxios className="text-purple-600" /> },
+  { name: "REST API", icon: <Globe className="text-blue-600" /> },
   { name: "Tailwind CSS", icon: <SiTailwindcss className="text-sky-400" /> },
   { name: "Material UI", icon: <SiMaterialdesign className="text-indigo-500" /> },
   { name: "Ant Design", icon: <SiAntdesign className="text-sky-600" /> },
@@ -32,6 +38,7 @@ const skills = [
   { name: "Vite", icon: <SiVite className="text-purple-600" /> },
   { name: "Feature-Sliced Design", icon: <Layers className="text-blue-600" /> },
   { name: "Vitest", icon: <TestTube className="text-green-600" /> },
+  { name: "React Testing Library", icon: <SiTestinglibrary className="text-red-500" /> },
   { name: "Cursor", icon: <MousePointer2 className="text-gray-800 dark:text-gray-100" /> },
 ];
 
