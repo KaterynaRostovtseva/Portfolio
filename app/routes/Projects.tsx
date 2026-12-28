@@ -7,8 +7,8 @@ const projects = [
   {
     title: { ua: "Лендинг на Contentful", en: "Contentful landing" },
     description: {
-      ua: "Оплачений клієнтський лендинг, жовтень 2025 – лютий 2026. Контент публікується в Contentful і виводиться в React. Репозиторій закритий.",
-      en: "Paid client landing page, Oct 2025 – Feb 2026. Content is published in Contentful and rendered in React. The repository is private.",
+      ua: "Фриланс / оплачений клієнтський проєкт, Web studio A. Boyko, жовтень 2025 – лютий 2026. Контент публікується в Contentful і виводиться в React. Репозиторій закритий.",
+      en: "Freelance / paid client project, Web studio A. Boyko, Oct 2025 – Feb 2026. Content is published in Contentful and rendered in React. The repository is private.",
     },
     tech: ["React", "React Router", "Remix", "Contentful"],
     links: [],
@@ -16,17 +16,20 @@ const projects = [
   {
     title: { ua: "CRM автошколи", en: "Driving School CRM" },
     description: {
-      ua: "Командний pet-проєкт Team Challenge, серпень 2026 – грудень 2026. Екрани для учнів, адміністраторів, викладачів теорії та інструкторів. Розклад, запис на практику, теорія онлайн і тести.",
-      en: "Team pet project for Team Challenge, Aug 2026 – Dec 2026. Screens for students, administrators, theory teachers, and instructors. Schedules, practical-lesson booking, online theory, and tests.",
+      ua: "Командний продуктовий проєкт Team Challenge, серпень 2026 – грудень 2026. Єдина фронтенд-розробниця. Екрани для учнів, адміністраторів, викладачів теорії та інструкторів. Розклад, запис на практику, теорія онлайн і тести.",
+      en: "Team Product Project for Team Challenge, Aug 2026 – Dec 2026. Sole frontend developer. Screens for students, administrators, theory teachers, and instructors. Schedules, practical-lesson booking, online theory, and tests.",
     },
     tech: ["React", "TypeScript", "Redux Toolkit", "RTK Query", "Ant Design", "Vitest"],
-    links: [{ href: "https://github.com/stage-drive/stage-drive-frontend", label: { ua: "Код на GitHub", en: "GitHub code" } }],
+    links: [
+      { href: "https://stage-drive-frontend-test-910081714151.us-central1.run.app/login", label: { ua: "Відкрити сайт", en: "Open site" } },
+      { href: "https://github.com/stage-drive/stage-drive-frontend", label: { ua: "Код на GitHub", en: "GitHub code" } },
+    ],
   },
   {
     title: { ua: "Wearly Shop", en: "Wearly Shop" },
     description: {
-      ua: "Командний pet-проєкт Team Challenge, березень 2026 – листопад 2026. Магазин одягу: каталог, кабінет, промокоди й адмінка. Архітектура Feature-Sliced Design.",
-      en: "Team pet project for Team Challenge, Mar 2026 – Nov 2026. Clothing store with a catalog, account, promo codes, and an admin panel. Feature-Sliced Design.",
+      ua: "Командний продуктовий проєкт Team Challenge, березень 2026 – листопад 2026. Єдина фронтенд-розробниця. Магазин одягу: каталог, кабінет, промокоди й адмінка. Архітектура Feature-Sliced Design.",
+      en: "Team Product Project for Team Challenge, Mar 2026 – Nov 2026. Sole frontend developer. Clothing store with a catalog, account, promo codes, and an admin panel. Feature-Sliced Design.",
     },
     tech: ["Next.js", "React", "TypeScript", "Redux Toolkit", "RTK Query", "REST API", "Feature-Sliced Design"],
     image: "/images/wearly-shop-store.png",
@@ -36,8 +39,8 @@ const projects = [
   {
     title: { ua: "Coffeelane", en: "Coffeelane" },
     description: {
-      ua: "Командний pet-проєкт, травень 2025 – лютий 2026. Магазин кави: каталог, кошик, оформлення замовлення, авторизація й адмінка.",
-      en: "Team pet project, May 2025 – Feb 2026. Coffee store with a catalog, cart, checkout, authentication, and an admin area.",
+      ua: "Командний продуктовий проєкт, травень 2025 – лютий 2026. Єдина фронтенд-розробниця. Магазин кави: каталог, кошик, оформлення замовлення, авторизація й адмінка.",
+      en: "Team Product Project, May 2025 – Feb 2026. Sole frontend developer. Coffee store with a catalog, cart, checkout, authentication, and an admin area.",
     },
     tech: ["React", "Redux Toolkit", "Material UI", "REST API", "Axios", "Vite"],
     image: "/images/Coffee page.png",

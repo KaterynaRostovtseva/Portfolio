@@ -16,6 +16,7 @@ export default function Header() {
     { to: "/#skills", label: t.skills, id: "skills" },
     { to: "/#services", label: t.services, id: "services" },
     { to: "/#projects", label: t.projects, id: "projects" },
+    { to: "/#recommendations", label: t.recommendations, id: "recommendations" },
     { to: "/#contacts", label: t.contacts, id: "contacts" },
   ];
 
